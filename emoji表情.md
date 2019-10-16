@@ -51,7 +51,7 @@
 | :wheelchair: (坐姿)                      | `:wheelchair:`                | 提高可访问性                |
 | :bulb: (灯泡)                            | `:bulb:`                      | 记录源代码                  |
 | :beers: (干杯)                           | `:beers:`                     | 醉生梦死的写代码            |
-| :speech_balloon: (提示栏)                | `:speech_balloon:`            | 更新文字              |
+| :speech_balloon: (提示栏)                | `:speech_balloon:`            | 更新文本和文字              |
 | :card_file_box: (卡片盒子)               | `:card_file_box:`             | 执行与数据库相关的更改      |
 | :loud_sound: (有声喇叭)                  | `:loud_sound:`                | 添加日志                    |
 | :mute: (静音喇叭)                        | `:mute:`                      | 删除日志                    |
